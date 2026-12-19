@@ -1,4 +1,4 @@
-# demo-scala-jaxb-over
+# claims-processor
 
 An sbt + scoverage project where a **too-broad build-side exclusion over-reports coverage**:
 

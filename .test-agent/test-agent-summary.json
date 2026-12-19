@@ -1,5 +1,5 @@
 {
-  "repo": "demo-scala-jaxb-over",
+  "repo": "claims-processor",
   "branch": "main",
   "coverage_pct": 78.3,
   "lines_to_cover": 23,

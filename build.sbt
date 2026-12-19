@@ -1,4 +1,4 @@
-name := "demo-scala-jaxb-over"
+name := "claims-processor"
 
 version := "0.1.0"
 
