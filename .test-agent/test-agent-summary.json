@@ -1,6 +1,6 @@
 {
   "repo": "claims-processor",
-  "branch": "main",
+  "branch": "master",
   "coverage_pct": 78.3,
   "lines_to_cover": 23,
   "uncovered_lines": 5,
